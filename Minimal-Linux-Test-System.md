@@ -184,3 +184,5 @@ sudo apt install gawk
 3、cpio.gz文件解压：
 
 [https://www.linuxquestions.org/questions/red-hat-31/extract-cpio-gz-file-816262/](https://www.linuxquestions.org/questions/red-hat-31/extract-cpio-gz-file-816262/)
+
+参考：<https://zhuanlan.zhihu.com/p/77564702>
