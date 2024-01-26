@@ -166,6 +166,10 @@ CONFIG_ARM64_WORKAROUND_SPECULATIVE_AT=n
 CONFIG_ARM64_ERRATUM_1165522=n
 CONFIG_ARM64_ERRATUM_1319367=n
 ```
+交叉编译：
+```
+aarch64-none-linux-gnu-g++ test.cpp --sysroot=/home/deploy/hqemu_docker/linux/aarch64/rootfs/ -I/home/deploy/hqemu_docker/linux/aarch64/rootfs/include/ -o addr_test -nostdlib -L/home/deploy/hqemu_docker/linux/aarch64/rootfs/lib/ -lc
+```
 
 **备注：**
 1、编译linux内核时gnu bc报错（"/bin/sh: bc: command not found"）：
