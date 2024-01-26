@@ -20,6 +20,7 @@ How build busybox:
 ```
 Change build type to static, navigating in menuconfig to Busybox Settings -> Build Options and checking “Build BusyBox as a static binary (no shared libs)” option.
 ```
+备注通过修改"Config.in"中的构建选项，选择Static Build
 
 ```
 cd busybox-1.36.1
