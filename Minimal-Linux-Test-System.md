@@ -190,4 +190,6 @@ sudo apt install gawk
 
 [https://www.linuxquestions.org/questions/red-hat-31/extract-cpio-gz-file-816262/](https://www.linuxquestions.org/questions/red-hat-31/extract-cpio-gz-file-816262/)
 
+<https://unix.stackexchange.com/questions/745516/kernel-panic-not-syncing-vfs-unable-to-mount-root-fs-on-unknown-block0-0>
+
 参考：<https://zhuanlan.zhihu.com/p/77564702>
