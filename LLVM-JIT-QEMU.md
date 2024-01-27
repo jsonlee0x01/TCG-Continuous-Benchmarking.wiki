@@ -22,7 +22,7 @@ llvm 9.0
 ```
 rules.mak:
 ```
-# NOTE: we can export these flags with `llvm-config --cflags --ldflags --system-libs --libs Core ExecutionEngine Interpreter MC MCJIT        Support nativecodegen X86AsmParser'
+# NOTE: we can export these flags with `llvm-config --cflags --ldflags --system-libs --libs Core ExecutionEngine Interpreter MC MCJIT Support nativecodegen X86AsmParser'
 LLVM_CFLAGS_COMPILE = $(shell llvm-config --cflags)                                                                     
-LLVM_CFLAGS_LINK = $(shell llvm-config --cflags --ldflags --system-libs --libs Core ExecutionEngine Interpreter MC MCJIT Support             nativecodegen X86AsmParser) -lffi
+LLVM_CFLAGS_LINK = $(shell llvm-config --cflags --ldflags --system-libs --libs Core ExecutionEngine Interpreter MC MCJIT Support nativecodegen X86AsmParser) -lffi
 ```
