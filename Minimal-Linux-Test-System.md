@@ -20,6 +20,7 @@ How build busybox:
 ```
 Change build type to static, navigating in menuconfig to Busybox Settings -> Build Options and checking “Build BusyBox as a static binary (no shared libs)” option.
 ```
+
 备注通过修改"Config.in"中的构建选项，选择Static Build
 
 ```
@@ -31,9 +32,9 @@ cd busybox-1.36.1
     make ARCH=arm64 CROSS_COMPILE=aarch64-none-linux-gnu- install CONFIG_PREFIX=./BUSYBOX
 ```
 
-```
-How build Linux:
-```
+
+**How build Linux:**
+
 
 ```
 cp linux.config linux-5.9.9/arch/arm64/configs/qemu_defconfig
@@ -42,9 +43,7 @@ cp linux.config linux-5.9.9/arch/arm64/configs/qemu_defconfig
     make ARCH=arm64 CROSS_COMPILE=aarch64-none-linux-gnu- -j$(nproc --all)
 ```
 
-```
-How build glibc:
-```
+**How build glibc:**
 
 ```
 cd glibc-2.38
@@ -54,7 +53,7 @@ cd glibc-2.38
     make install DESTDIR=${BUILDPATH}/glibc-2.38/GLIBC
 ```
 
-How build image:
+**How build image:**
 
 ```
 cd ${BUILDDIR};
@@ -68,7 +67,7 @@ cd ${BUILDDIR};
    find . -print0 | cpio --null -ov --format=newc | gzip -9 > ../rootfs.cpio.gz ;
 ```
 
-Run qemu with built image:
+**Run qemu with built image:**
 
 ```
 LLVM_MODE="hybridm" LLVM_CMD="-threads 4" ./qemu-system-aarch64 -machine virt -cpu cortex-a57 -machine type=virt -nographic -smp 4 -m 4096 -kernel ${BUILDDIR}/Image -initrd ${BUILDDIR}/rootfs.cpio.gz -serial mon:stdio -append "root=/dev/mem serial=ttyAMA0" -nographic
