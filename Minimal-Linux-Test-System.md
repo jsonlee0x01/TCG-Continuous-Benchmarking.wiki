@@ -84,6 +84,7 @@ exec /bin/sh
 ```
 LLVM_MODE="hybridm" LLVM_CMD="-threads 4" ./qemu-system-aarch64 -machine virt -cpu cortex-a57 -machine type=virt -nographic -smp 4 -m 4096 -kernel ${BUILDDIR}/Image -initrd ${BUILDDIR}/rootfs.cpio.gz -serial mon:stdio -append "root=/dev/mem serial=ttyAMA0" -nographic
 ```
+`-monitor telnet::8888,server,nowait`用于qemu monitor, `telnet 127.0.0.1 8888`
 
 ---
 
