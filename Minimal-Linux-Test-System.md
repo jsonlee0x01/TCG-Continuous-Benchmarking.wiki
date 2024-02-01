@@ -207,3 +207,5 @@ sudo apt install gawk
 <https://unix.stackexchange.com/questions/745516/kernel-panic-not-syncing-vfs-unable-to-mount-root-fs-on-unknown-block0-0>
 
 参考：<https://zhuanlan.zhihu.com/p/77564702>
+
+<https://blog.jm233333.com/linux-kernel/build-and-run-a-tiny-linux-kernel-on-qemu>
