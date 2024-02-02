@@ -11,3 +11,7 @@ QEMU system boot time:
 ```
 ps -eo cmd,etime | grep qemu
 ```
+调整指令翻译时的TB-size（默认1024M）
+```
+-accel tcg,tb-size=2048 \
+```
