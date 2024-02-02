@@ -15,3 +15,8 @@ ps -eo cmd,etime | grep qemu
 ```
 -accel tcg,tb-size=2048 \
 ```
+查看qemu进程host内存和cpu占用，`top -p`即可（`RES`和`%CPU`）。
+```
+ PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND                                                              
+ 526637 root      20   0 6824020 915808  20636 S 154.5   5.6   5:44.02 qemu-system-aar
+```
