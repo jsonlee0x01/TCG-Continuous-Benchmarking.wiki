@@ -77,3 +77,4 @@ switch (extract32(insn, 25, 4)) {
 其中，loads and stores类型的指令会进入`static void disas_ldst(DisasContext *s, uint32_t insn)`函数，进一步进入`static void disas_ldst_pair(DisasContext *s, uint32_t insn)`，参考该函数可以拿到自己想要的指令信息。
 
 ARM64指令手册简易版：<https://tenloy.github.io/2021/04/17/Arm64-Handbook.html> & <https://armv8-doc.readthedocs.io/en/latest/06.html>
+ARM64指令cheatsheet: <https://courses.cs.washington.edu/courses/cse469/18wi/Materials/arm64.pdf>
