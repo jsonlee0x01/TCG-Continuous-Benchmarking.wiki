@@ -66,3 +66,12 @@ switch (extract32(insn, 25, 4)) {
         break;
     }
 ```
+`extract32(insn, 25, 4)`会解析指令的opcode（25-28这4位），分类如下：
++ Data Processing - immediate
++ Data Processing - register
++ Data Processing - SIMD and floating point
++ Branch, exception generation and system insns
++ Loads and stores
++ UNALLOCATED
+
+其中，loads and stores类型的指令会进入`static void disas_ldst(DisasContext *s, uint32_t insn)`函数，进一步进入`static void disas_ldst_pair(DisasContext *s, uint32_t insn)`，参考该函数可以拿到自己想要的指令信息。
