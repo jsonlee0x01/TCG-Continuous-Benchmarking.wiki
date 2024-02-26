@@ -1,4 +1,6 @@
-参考该链接：<https://lukaszgemborowski.github.io/articles/minimalistic-linux-system-on-qemu-arm.html>
+参考该链接：
++ <https://lukaszgemborowski.github.io/articles/minimalistic-linux-system-on-qemu-arm.html>
++ <http://loverpi.wikidot.com/faq:sbc:libre-aml-s805x-minimal-rootfs>
 
 Need to download:
 
