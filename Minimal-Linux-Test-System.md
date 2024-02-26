@@ -1,3 +1,4 @@
+参考该链接：<https://lukaszgemborowski.github.io/articles/minimalistic-linux-system-on-qemu-arm.html>
 
 Need to download:
 
