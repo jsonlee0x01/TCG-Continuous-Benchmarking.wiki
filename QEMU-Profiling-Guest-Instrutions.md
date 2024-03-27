@@ -4,6 +4,8 @@
 
 -------------
 
+## AArch64
+
 @file qemu/target/arm/translate-a64.c
 
 ```
@@ -78,3 +80,16 @@ switch (extract32(insn, 25, 4)) {
 
 ARM64指令手册简易版：<https://tenloy.github.io/2021/04/17/Arm64-Handbook.html> & <https://armv8-doc.readthedocs.io/en/latest/06.html>
 ARM64指令cheatsheet: <https://courses.cs.washington.edu/courses/cse469/18wi/Materials/arm64.pdf>
+
+## X86
+
+类似入口：
+
+@file qemu/target/i386/tcg/translate.c
+
+入口：
+
+```
+static void i386_tr_translate_insn(DisasContextBase *dcbase, CPUState *cpu)
+  ==> static bool disas_insn(DisasContext *s, CPUState *cpu)
+```
